@@ -1,0 +1,6 @@
+{
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/(spunglobal|pmg|icube|910nineten|sensatia|about|exploration|library|experiments)", "destination": "/index.html" }
+  ]
+}
